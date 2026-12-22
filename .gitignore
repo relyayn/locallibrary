@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+.venv/
+staticfiles/
+*.sqlite3
+Как запустить.txt
